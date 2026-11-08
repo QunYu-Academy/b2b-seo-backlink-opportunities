@@ -1,4 +1,4 @@
 interface:
   display_name: "竞品外链机会挖掘"
-  short_description: "查清竞品外链获取方法，交付可照着做的HTML行动指南"
-  default_prompt: "使用 $b2b-seo-backlink-opportunities，先统计这些竞品外链的共有来源，告诉我各组数量和全查工作量，结合我的行业给出建议，等我选择范围后再逐站查并交付 HTML 行动指南。"
+  short_description: "查清竞品外链获取方法，交付详细分层、可照着做的HTML行动指南"
+  default_prompt: "使用 $b2b-seo-backlink-opportunities，先统计这些竞品外链的共有来源，告诉我各组数量和全查工作量，结合我的行业给出建议，等我选择范围后再逐站查并交付详细、结构清晰的 HTML 行动指南。"
