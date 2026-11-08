@@ -1,0 +1,19 @@
+{
+  "version": "0.4.1",
+  "skill": "b2b-seo-backlink-opportunities",
+  "files": {
+    ".gitignore": "60c9bdd905fcf45ac485c680d32e9773962cf061b6f041dcddd033911558a672",
+    "README.md": "451dde8a874e553688b80526deaf2b966ca5955dc12666c8e182df11ea7ce006",
+    "RELEASE.md": "a5eb6a2242170feb8536fa0fc739e838a89500ba7d560eb456fcfad7896d6794",
+    "skills/b2b-seo-backlink-opportunities/SKILL.md": "5eb35ba34a9d328ee67aa6c24bfdaea182d86d2e25e3639300e83c508732fa90",
+    "skills/b2b-seo-backlink-opportunities/agents/openai.yaml": "d1818c46aba49f922a84b1759a9bcb3e491b6d1326377dbb9d93ad346e6ede47",
+    "skills/b2b-seo-backlink-opportunities/assets/public_suffix_list.dat": "027fe126522e646b2335c3d564750d7223f0994a1a460107ce4f3a40bd682310",
+    "skills/b2b-seo-backlink-opportunities/references/action-guide.md": "b7db8732165546b8d64613e03dfb4e25b147edb6e2c78593906c9509beb1a066",
+    "skills/b2b-seo-backlink-opportunities/references/batch-workflow.md": "43e509b617082283ee5062771619d7ba8775ffe4d9791a611e020e260a5c2531",
+    "skills/b2b-seo-backlink-opportunities/references/data-and-commands.md": "05d9272750646287a1b8fca691ebd44fdbbd879f8ac28f4cda02ff52f3870f8c",
+    "skills/b2b-seo-backlink-opportunities/references/export-guide.md": "d469dc2b9795fb3888be4da8216f4c48b1a636fd2b04dd0e6dd160c143cc9f50",
+    "skills/b2b-seo-backlink-opportunities/references/research-rubric.md": "7f27f9a4eeb603d697d75d7361a87b9fa95c997ceed8165e48c00ee279da96a0",
+    "skills/b2b-seo-backlink-opportunities/scripts/domains.py": "623a81a42788ba7016cf09640453bda27e260f665f25d842150012578b3d4d5a",
+    "skills/b2b-seo-backlink-opportunities/scripts/intersect.py": "803622049edd90c6486894f8de05e2e1f8e2bcafd0cbdc39e377d93e0bd00363"
+  }
+}
